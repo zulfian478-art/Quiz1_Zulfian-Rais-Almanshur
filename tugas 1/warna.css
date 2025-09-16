@@ -1,0 +1,142 @@
+*, html
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    background-color: cornsilk;
+}
+
+.navbar {
+    text-align: center;
+    background-color: tan;
+    padding: 10px 0
+}
+
+.nav-links {
+    list-style: none;
+    display: inline-flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline; 
+}
+
+.gambar
+{
+    width: 30%;
+    height: 30%;
+    
+}
+
+.perkenalan1 {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px; 
+    margin: 40px;
+}
+
+.gambar1 {
+    width: 200px; 
+    height: auto;
+    border-radius: 10px; 
+}
+
+.teks1 {
+    max-width: 500px;
+}
+
+.teks1 h2 {
+    margin: 0 0 10px 0;
+}
+
+.teks1 p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.logo_atas
+{
+    text-align: center;
+}
+
+.hiasan1 {
+    display: inline-block;      
+    background-color: orange;   
+    color: white;              
+    padding: 10px 20px;         
+    border-radius: 8px;        
+    margin: 20px;               
+    font-size: 28px;   
+    font-style: italic;
+    
+}
+
+
+.perkenalan2 {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px; 
+    margin: 40px;
+}
+.teks2 {
+    max-width: 500px;
+
+}
+
+.teks2 h2 {
+    margin: 0 0 10px 0;
+}
+
+.teks2 p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.gambar2 {
+    width: 200px; 
+    height: auto;
+    border-radius: 10px; 
+}
+
+.perkenalan3 {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px; 
+    margin: 40px;
+}
+.teks3 {
+    max-width: 500px;
+
+}
+
+.teks3 h2 {
+    margin: 0 0 10px 0;
+}
+
+.teks3 p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.gambar3 {
+    width: 200px; 
+    height: auto;
+    border-radius: 10px; 
+}
